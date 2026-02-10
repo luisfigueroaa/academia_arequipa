@@ -17,11 +17,26 @@
 			<div id="wrapper">
 
 				<!-- Header -->
-					<script>
-					fetch("partials/header.html")
-						.then(r => r.text())
-						.then(html => document.getElementById("header").innerHTML = html);
-					</script>
+					<header id="header">
+    					<div class="inner">
+
+        					<!-- Logo -->
+        					<a href="index.html" class="logo">
+            					<span class="symbol">
+                					<img src="images/logo-original.png" alt="">
+            					</span>
+            					<span class="title">ACADEMIA PREUNIVERSITARIA AQP</span>
+        					</a>
+
+        					<!-- Nav -->
+        					<nav>
+            					<ul>
+                					<li><a href="#menu">Menu</a></li>
+            					</ul>
+        					</nav>
+
+    					</div>
+					</header>
 				<!-- Menu -->
 					<nav id="menu">
 						<h2>Menu</h2>
